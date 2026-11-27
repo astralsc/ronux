@@ -1,0 +1,15 @@
+Ronux
+Copyright 2026 Zeph
+https://github.com/Zephkek/Ronux
+Licensed under the Apache License, Version 2.0.
+
+Ronux's Android runtime is based on Mocktail (https://github.com/komaruworld/mocktail),
+Copyright 2026 komaruworld, also under the Apache License, Version 2.0. Most of
+Mocktail's files were changed for Ronux.
+
+The Ronux Studio launcher is a port of the Windows Studio launcher from Blox7
+(https://github.com/Zephkek/Blox7), Copyright 2026 Zeph, under the Apache
+License, Version 2.0. The Windows compatibility shim was replaced with a
+system Wine/Proton runtime.
+
+Third-party code in Ronux keeps its own copyright and license.

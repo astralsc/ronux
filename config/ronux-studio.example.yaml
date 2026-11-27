@@ -1,0 +1,39 @@
+# Ronux Studio for Linux configuration.
+# Copy to ~/.config/ronux-studio/config.yaml and edit. The launcher manages this
+# file, but keeps comments and values it does not understand.
+
+# Integer: configuration schema version. Only version 1 is supported.
+version: 1
+
+updates:
+  # Boolean (default: true): download new Windows Studio payloads in the
+  # background and when Ronux Studio starts.
+  automatic: true
+
+links:
+  # Boolean (default: false): register this launcher as the desktop handler
+  # for roblox-studio: and roblox-studio-auth: URLs. Ronux Studio remembers and
+  # restores the previous handler when this is turned off.
+  register: false
+
+wine:
+  # String (default: auto): wine64, wine, proton, or an absolute path. The
+  # environment variables RONUX_STUDIO_WINE and WINE are also consulted.
+  binary: auto
+  # String (default: auto): WINEPREFIX to use. "auto" keeps a private prefix
+  # under ~/.local/share/ronux-studio/wineprefix; RONUX_STUDIO_WINEPREFIX and
+  # WINEPREFIX can override it when this is "auto".
+  prefix: auto
+  # String (default: auto): auto, vulkan (DXVK), or opengl (wined3d).
+  renderer: auto
+  # String (default: -all): value passed to WINEDEBUG.
+  debug: "-all"
+
+mods:
+  # Optional absolute paths to replacement files. Each file is copied into
+  # the active Studio version; originals are stored as .s7keep and restored
+  # when the mod is removed.
+  arrow: ""
+  hand: ""
+  font: ""
+  icon: ""

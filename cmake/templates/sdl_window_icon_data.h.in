@@ -1,0 +1,20 @@
+#ifndef RONUX_PLATFORM_SDL_WINDOW_ICON_DATA_H_
+#define RONUX_PLATFORM_SDL_WINDOW_ICON_DATA_H_
+
+#include <cstddef>
+
+namespace ronux {
+namespace platform {
+namespace internal {
+
+inline constexpr unsigned char kRonuxWindowIconPng[] = {
+    @RONUX_WINDOW_ICON_BYTES@
+};
+inline constexpr std::size_t kRonuxWindowIconPngSize =
+    sizeof(kRonuxWindowIconPng);
+
+}  // namespace internal
+}  // namespace platform
+}  // namespace ronux
+
+#endif  // RONUX_PLATFORM_SDL_WINDOW_ICON_DATA_H_

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Ronux Studio
+GenericName=Roblox Studio Launcher
+Comment=Run Roblox Studio through Wine or Proton
+Exec=ronux-studio %U
+TryExec=ronux-studio
+Icon=ronux-studio
+Terminal=false
+Categories=Game;
+MimeType=x-scheme-handler/roblox-studio;x-scheme-handler/roblox-studio-auth;
+StartupNotify=true
