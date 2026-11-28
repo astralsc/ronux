@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Ronux
+GenericName=Roblox Client
+Comment=Run Roblox's Android client natively on Linux
+Exec=ronux
+TryExec=ronux
+Icon=ronux
+Terminal=false
+Categories=Game;
+StartupNotify=true

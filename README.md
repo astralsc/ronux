@@ -97,6 +97,9 @@ To install into a prefix (optional):
 cmake --install build --prefix "$HOME/.local"
 ```
 
+Installing also adds desktop entries for Ronux and Ronux Studio, so both appear in the
+applications menu and can be pinned to a desktop or dock.
+
 ## Running
 
 Run the binary from the build directory so it finds the helper and stubs next to it:
@@ -177,8 +180,8 @@ Useful environment variables:
 - `RONUX_STUDIO_WINE` — Wine/Proton binary to use.
 - `RONUX_STUDIO_WINEPREFIX` — Wine prefix to use.
 
-Installing the project also installs `ronux-studio.desktop` and its icon, so it can be pinned
-to a desktop or used as the default `roblox-studio:` handler after enabling link registration.
+Ronux Studio's `ronux-studio.desktop` can also be used as the default `roblox-studio:` and
+`roblox-studio-auth:` handler after enabling link registration in Settings.
 
 ## License
 

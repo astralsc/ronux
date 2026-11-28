@@ -753,6 +753,13 @@ install(FILES
 install(FILES config/ronux-studio.example.yaml
   DESTINATION "${RONUX_INSTALL_DATA_DIR}/ronux-studio"
 )
+install(FILES desktop/ronux.desktop
+  DESTINATION "${CMAKE_INSTALL_DATADIR}/applications"
+)
+install(FILES desktop/ronux.svg
+  DESTINATION "${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps"
+  RENAME ronux.svg
+)
 install(FILES desktop/ronux-studio.desktop
   DESTINATION "${CMAKE_INSTALL_DATADIR}/applications"
 )
